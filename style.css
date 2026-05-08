@@ -734,6 +734,35 @@ p.lead {
     box-shadow: 0 20px 50px rgba(0,0,0,0.08);
 }
 
+/* Theory specific image variant */
+.kaku-img--theory {
+    width: 35% !important; /* Smaller size as requested */
+    max-height: 420px;
+    float: right;
+    margin-left: 40px;
+    margin-top: 40px; /* Adjust position to align with text */
+    margin-bottom: 25px;
+    overflow: visible;
+}
+
+.kaku-img--theory img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    border-radius: 20px;
+    border: 1px solid rgba(0,0,0,0.05);
+    padding: 5px;
+    background: #ffffff;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+    transition: all 0.4s ease;
+}
+
+/* Reduced animation specifically for this image */
+.kaku-img--theory img:hover {
+    transform: scale(1.02) translateY(-3px) !important;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.12) !important;
+}
+
 /* Top-aligned kaku-profile with spacing */
 .kaku-profile--top {
     align-items: flex-start;
@@ -747,7 +776,8 @@ p.lead {
 
 /* Hubungan section spacing */
 .hubungan-section {
-    margin-top: 50px; /* Reduced from 140px */
+    margin-top: 80px; 
+    margin-bottom: 140px; /* Increased to separate from Hotspot analysis */
 }
 
 /* Large section heading */
