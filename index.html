@@ -199,10 +199,10 @@
                 <div class="pill-header">Data yang Digunakan</div>
                 <div class="metod-card glass-card">
                     <ul class="metod-list">
-                        <li>Data lokasi outlet pizza</li>
-                        <li>Data koordinat longitude & latitude</li>
-                        <li>Data jaringan jalan Kota Makassar</li>
-                        <li>Data administrasi wilayah</li>
+                        <li>Peta administrasi</li>
+                        <li>Titik koordinat usaha (Pizza)</li>
+                        <li>Kepadatan penduduk</li>
+                        <li>Jaringan jalan</li>
                     </ul>
                 </div>
             </div>
@@ -357,7 +357,7 @@
 
             if (modal && modalImg && closeModal) {
                 // Target all images inside map containers
-                const mapImages = document.querySelectorAll('.kaku-img img, .kaku-img--wide img, .qgis-logo-box img, .peta-card img');
+                const mapImages = document.querySelectorAll('.kaku-img img, .kaku-img--wide img, .qgis-logo-box img, .peta-card img, .org-photo img');
                 
                 mapImages.forEach(img => {
                     img.addEventListener('click', function() {
