@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GIS for Business - Presentasi</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="bg-graphic"></div>
+
+    <nav>
+        <div class="logo">Kelompok 8</div>
+        <button class="mobile-menu-btn" id="mobileBtn">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <div class="nav-links" id="navLinks">
+            <div class="mobile-nav-header">KELOMPOK 8</div>
+            <a href="#hero">Beranda</a>
+            <a href="#anggota">Anggota</a>
+            <a href="#latar-belakang">Latar Belakang</a>
+            <a href="#tentang-lokasi">Tentang Lokasi</a>
+            <a href="#landasan-teori">Landasan Teori</a>
+            <a href="#metodologi">Metodologi</a>
+            <a href="#visualisasi-peta">Peta</a>
+            <div class="dropdown">
+                <a href="#" class="dropdown-toggle">Materi LK</a>
+                <div class="dropdown-menu">
+                    <a href="https://docs.google.com/document/d/1E6H4TYxSmycnCz0roi4Zkh3FzjxudKE7/edit?usp=sharing&ouid=107963516248393202414&rtpof=true&sd=true" target="_blank">LK 1</a>
+                    <a href="https://docs.google.com/document/d/1hD4Cvz5b0VIi8b44SNNUHu1wPU11GyX-/edit?usp=sharing&ouid=107963516248393202414&rtpof=true&sd=true" target="_blank">LK 2</a>
+                    <a href="https://docs.google.com/document/d/1zVmp90a_rwk0xTaN67-kM9dx1f9Bg-uw/edit?usp=drive_link&ouid=107963516248393202414&rtpof=true&sd=true" target="_blank">LK 3</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Slide 1: Hero Slider -->
+    <section id="hero">
+        <!-- Background Slider Images -->
+        <div class="hero-slider">
+            <img src="images/Background Pizza.jpg" alt="Background 1" class="active">
+            <img src="images/Background Pizza 1.jpg" alt="Background 2" class="active">
+            <img src="images/Background Pizza 2.jpg" alt="Background 3" class="active">
+        </div>
+
+        <div class="animate" style="position: relative; z-index: 10;">
+            <div class="hero-badge">UAS GIS For Business</div>
+            <h1>Analisis Lokasi Bisnis<br><span>Pizza Di Kota Makassar</span></h1>
+            <p class="lead">Pemanfaatan Sistem Informasi Geografis (GIS) dalam Strategi Ekspansi Bisnis: Analisis Lokasi Optimal untuk Outlet Pizza di Kota Makassar Menggunakan Analisis Hospot Competition - Kernel Density & Analisis Jaringan Jalan.</p>
+            <a href="#anggota" class="btn btn-primary">Mulai Presentasi</a>
+        </div>
+    </section>
+
+    <!-- Slide 2: Anggota Kelompok -->
+    <section id="anggota" class="alt-bg">
+        <h2 class="section-title text-center">KELOMPOK 8</h2>
+        <div class="org-tree animate">
+            <!-- Top Level: Ketua -->
+            <div class="org-node leader-node">
+                <div class="org-card leader">
+                    <div class="org-photo">
+                        <img src="Foto Anggota/Fauzan.jpg" alt="Muhammad Fauzan Ali Fatah">
+                    </div>
+                    <div class="org-info">
+                        <span class="role">Ketua</span>
+                        <h3>Muhammad Fauzan Ali Fatah</h3>
+                        <span class="nim">240907500027</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Connecting Lines logic will be in CSS -->
+            <!-- Connecting lines are handled in CSS -->
+
+            <!-- Bottom Level: Members -->
+            <div class="org-members-row">
+                <!-- Member 2 -->
+                <div class="org-node">
+                    <div class="org-card">
+                        <div class="org-photo">
+                            <img src="Foto Anggota/Naufal.jpeg" alt="Ahmad Naufal Dzakwy">
+                        </div>
+                        <div class="org-info">
+                            <span class="role">Anggota</span>
+                            <h3>AHMAD NAUFAL DZAKY</h3>
+                            <span class="nim">240907502037</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Member 3 -->
+                <div class="org-node">
+                    <div class="org-card">
+                        <div class="org-photo">
+                            <img src="Foto Anggota/Hasrah.jpeg" alt="Hasrah Latif">
+                        </div>
+                        <div class="org-info">
+                            <span class="role">Anggota</span>
+                            <h3>HASRAH TASKIA</h3>
+                            <span class="nim">240907502034</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Member 4 -->
+                <div class="org-node">
+                    <div class="org-card">
+                        <div class="org-photo">
+                            <img src="Foto Anggota/Nahda.jpeg" alt="Nahda Adha Khairiyah">
+                        </div>
+                        <div class="org-info">
+                            <span class="role">Anggota</span>
+                            <h3>NAHDATUNNISA ALFITRAH</h3>
+                            <span class="nim">240907502031</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Member 5 -->
+                <div class="org-node">
+                    <div class="org-card">
+                        <div class="org-photo">
+                            <img src="Foto Anggota/Miskah.jpeg" alt="Miskah Khairunnisa">
+                        </div>
+                        <div class="org-info">
+                            <span class="role">Anggota</span>
+                            <h3>MISKATUL JANNAH</h3>
+                            <span class="nim">240907501045</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 3: Latar Belakang -->
+    <section id="latar-belakang" style="--lb-bg: url('images/Background\ Pizza\ 2.jpg');">
+        <h2 class="section-title">Latar Belakang</h2>
+        <div class="background-content animate">
+            <div class="bg-text-box">
+                <span class="quote-mark">"</span>
+                <p>Perkembangan bisnis kuliner di Kota Makassar mengalami peningkatan yang cukup pesat, khususnya pada usaha makanan cepat saji seperti pizza. Banyaknya kompetitor menyebabkan pelaku usaha harus mampu menentukan lokasi bisnis yang strategis agar dapat menjangkau konsumen secara efektif.</p>
+                <p>GIS (Geographic Information System) dapat membantu dalam analisis spasial untuk mengetahui persebaran usaha, kepadatan kompetitor, serta aksesibilitas jaringan jalan sehingga mendukung pengambilan keputusan bisnis yang lebih tepat.</p>
+                <p>Metode analisis hotspot dan kernel density digunakan untuk mengidentifikasi area dengan konsentrasi tinggi, sementara analisis jaringan jalan membantu mengevaluasi aksesibilitas dari berbagai arah sehingga memberikan rekomendasi lokasi yang paling potensial untuk pengembangan bisnis.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 4: Tentang Lokasi (Profil PIZZA) -->
+    <section id="tentang-lokasi">
+        <h2 class="section-title">Profil Pizza Di Kota Makassar</h2>
+        <div class="kaku-profile animate">
+            <div class="kaku-img">
+                <img src="images/Profil Pizza.jpg" alt="Profil Pizza Makassar">
+            </div>
+            <div class="kaku-content">
+                <p>Pizza Makassar merupakan UMKM kuliner lokal yang berkembang di Kota Makassar, Sulawesi Selatan. Mengusung konsep makanan cepat saji modern, usaha ini menghadirkan berbagai menu pizza dengan harga terjangkau dan cita rasa yang sesuai dengan selera masyarakat lokal.</p>
+                <p>Dengan memanfaatkan lokasi strategis dan analisis GIS (Geographic Information System), Pizza Makassar mampu menentukan persebaran outlet yang efektif untuk menjangkau lebih banyak konsumen. Strategi ini membantu usaha dalam memahami potensi pasar serta meningkatkan daya saing bisnis kuliner di Kota Makassar.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 5: Landasan Teori -->
+    <section id="landasan-teori" class="alt-bg" style="--lt-bg: url('images/Background\ Landasan\ Teori.jpg');">
+        <h2 class="section-title">Landasan Teori GIS Business</h2>
+        
+        <div class="kaku-profile animate kaku-profile--right">
+            <!-- Gambar di Sebelah Kanan (Floating) -->
+            <div class="kaku-img">
+                <img src="Foto Peta/Peta Outlet Pizza Di Makassar.jpg" alt="Ilustrasi Landasan Teori">
+            </div>
+            <!-- Teks di Sebelah Kiri -->
+            <div class="kaku-content">
+                <p>
+                    <strong>Sistem Informasi Geografis (GIS)</strong> merupakan platform berbasis komputer yang berfungsi mengelola dan menganalisis data berreferensi spasial untuk mengungkap hubungan antara lokasi bisnis dengan variabel eksternal seperti kepadatan penduduk dan aksesibilitas.
+                </p>
+                <p>
+                    <strong>Teori Lokasi Sentral (Central Place Theory)</strong> berfokus pada distribusi layanan ekonomi berdasarkan jangkauan (range) dan ambang batas (threshold) untuk memetakan radius efektif jangkauan pelanggan dalam menopang keberlangsungan UMKM.
+                </p>
+                <p>
+                    Metode analisis spasial dalam penelitian ini mencakup <strong>Kernel Density Estimation (KDE)</strong> yang memetakan titik-titik intensitas aktivitas usaha, serta <strong>Hotspot Analysis</strong> untuk mengidentifikasi kluster statistik signifikan yang menunjukkan pengelompokan usaha secara akurat.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 6: Data & Metodologi -->
+    <section id="metodologi" class="glass-section">
+        <h2 class="section-title">Data & Metodologi</h2>
+        
+        <div class="metod-grid animate">
+            <!-- Card 1 -->
+            <div class="metod-item-container">
+                <div class="pill-header">Data yang Digunakan</div>
+                <div class="metod-card glass-card">
+                    <ul class="metod-list">
+                        <li>Data lokasi outlet pizza</li>
+                        <li>Data koordinat longitude & latitude</li>
+                        <li>Data jaringan jalan Kota Makassar</li>
+                        <li>Data administrasi wilayah</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="metod-item-container">
+                <div class="pill-header">Software</div>
+                <div class="metod-card glass-card software-card">
+                    <div class="qgis-logo-box">
+                        <img src="images/Backgorund QGIS.jpg" alt="QGIS Logo">
+                    </div>
+                    <ul class="metod-list">
+                        <li>Q-GIS (Quantum GIS)</li>
+                        <li>Microsoft Excel</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="metod-item-container">
+                <div class="pill-header">Metode Analisis</div>
+                <div class="metod-card glass-card">
+                    <ul class="metod-list">
+                        <li>Kernel Density</li>
+                        <li>Hotspot Analysis</li>
+                        <li>Buffer Analysis</li>
+                        <li>Kepadatan Penduduk</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Slide 7: Visualisasi Peta (Hasil QGIS) -->
+    <section id="visualisasi-peta" class="alt-bg">
+        <h2 class="section-title">Visualisasi Peta</h2>
+        <p class="subtitle">4 Analisis Peta Di Kota Makassar Menggunakan Beberapa Teknik Analisis</p>
+        
+        <div class="kaku-profile animate">
+            <div class="kaku-img kaku-img--wide">
+                <img src="Foto Peta/Peta Kepadatan.jpg" alt="Peta Kepadatan Penduduk">
+            </div>
+            <div class="kaku-content">
+                <h3 class="metod-card-title text-left" style="font-size: 1.3rem; margin-bottom: 20px;">Analisis Kepadatan Penduduk</h3>
+                <p>Peta tersebut menunjukkan hubungan antara tingkat kepadatan penduduk di Kota Makassar dengan persebaran kompetitor bisnis pizza. Berdasarkan legenda, warna putih menunjukkan wilayah tidak padat, biru muda menunjukkan wilayah padat, biru menunjukkan sangat padat, dan biru tua menunjukkan wilayah sangat padat sekali. Semakin gelap warna pada peta, semakin tinggi jumlah penduduk di wilayah tersebut.</p>
+                <p>
+                    Wilayah dengan kepadatan tertinggi terlihat di Kecamatan Mariso yang ditandai warna biru tua. Selain itu, Kecamatan Mamajang, sebagian Rappocini, Wajo, Bontoala, dan Tallo juga termasuk wilayah dengan kepadatan tinggi karena berwarna biru gelap. Hal ini menunjukkan bahwa kawasan tengah dan selatan Kota Makassar memiliki jumlah penduduk yang lebih besar dibanding wilayah lainnya. Kecamatan Panakkukang, Ujung Pandang, dan Tamalate termasuk kategori padat hingga sangat padat. Sementara itu, wilayah seperti Biringkanaya, Manggala, dan Tamalanrea memiliki kepadatan lebih rendah karena didominasi warna putih atau biru muda.
+
+                </p>
+            </div>
+        </div>
+
+        <!-- Lanjutan Visualisasi Peta (Distribusi Outlet) -->
+        <div class="kaku-profile animate kaku-profile--top kaku-profile--right">
+            <div class="kaku-img kaku-img--wide">
+                <img src="Foto Peta/Analisis Kepadatan Penduduk.jpg" alt="Peta Distribusi Outlet">
+            </div>
+            <div class="kaku-content">
+                <h3 class="metod-card-title text-left" style="font-size: 1.3rem; margin-bottom: 20px;">Analisis Persebaran Outlet Pizza</h3>
+                <p>
+                    Peta yang ditampilkan merupakan peta distribusi lokasi outlet Kaku Food yang tersebar di wilayah Kota Makassar dan sekitarnya. Peta ini menggunakan pendekatan spasial untuk menunjukkan titik-titik lokasi outlet secara geografis pada wilayah administratif kota, yang ditampilkan dalam bentuk area berwarna hijau dengan batas wilayah berwarna merah.
+                </p>
+                <p>
+                    Peta ini berfungsi sebagai alat bantu visual yang sangat berguna untuk memahami jangkauan operasional dan strategi distribusi gerai yang diterapkan oleh Kaku Food. Melalui visualisasi ini, dapat diidentifikasi area yang telah tercakup oleh layanan Kaku Food dan wilayah mana yang masih memiliki potensi untuk pengembangan outlet baru. Selain itu, peta ini juga dapat digunakan dalam konteks analisis pasar, perencanaan logistik, serta pengambilan keputusan dalam ekspansi bisnis. Titik merah pada peta menunjukkan lokasi kompetitor pizza. Persebarannya lebih banyak berada di wilayah yang padat penduduk, seperti Rappocini, Mamajang, Panakkukang, dan Makassar. Ini menunjukkan bahwa kompetitor cenderung memilih lokasi dengan jumlah penduduk tinggi karena potensi pasarnya lebih besar. Sebaliknya, wilayah dengan kepadatan rendah memiliki lebih sedikit kompetitor pizza. Secara keseluruhan, peta ini memperlihatkan bahwa semakin tinggi kepadatan penduduk suatu wilayah, semakin banyak pula persebaran kompetitor pizza di daerah tersebut.
+                </p>
+            </div>
+        </div>
+
+        <!-- Hubungan Distribusi dan Lokasi -->
+        <div class="animate hubungan-section">
+            <h2 class="text-center section-heading-lg">Hubungan antara Distribusi Penduduk dan Lokasi Outlet</h2>
+            
+            <div class="peta-row">
+                <!-- Peta Distribusi Outlet -->
+                <div class="peta-card">
+                    <img src="Foto Peta/Peta Outlet Pizza Di Makassar.jpg" alt="Peta Distribusi Outlet">
+                </div>
+                <!-- Peta Kepadatan Penduduk -->
+                <div class="peta-card">
+                    <img src="Foto Peta/Peta Kepadatan.jpg" alt="Peta Kepadatan Penduduk">
+                </div>
+            </div>
+
+            <div class="kaku-content kaku-content--centered">
+                <p>
+                    Berdasarkan peta di atas, terlihat bahwa persebaran outlet Kaku Food belum optimal menjangkau wilayah dengan kepadatan penduduk tinggi. Kecamatan seperti Tallo (25.387 jiwa), Wajo (14.769 jiwa), dan Ujung Tanah (26.307 jiwa) memiliki jumlah penduduk yang besar, namun tidak memiliki satu pun outlet Kaku Food. Sebaliknya, wilayah seperti Tamalanrea dan Manggala yang memiliki penduduk lebih sedikit justru telah memiliki lebih dari satu outlet.
+                </p>
+                <p>
+                    Ketimpangan ini menunjukkan bahwa ekspansi outlet sebelumnya belum mempertimbangkan faktor kepadatan penduduk secara strategis. Potensi pasar di kecamatan padat seperti Tallo dan Wajo sangat besar, namun belum dimanfaatkan. Oleh karena itu, wilayah-wilayah tersebut harus menjadi prioritas utama ekspansi untuk memaksimalkan jangkauan pasar dan efisiensi operasional Kaku Food.
+                </p>
+            </div>
+        </div>
+
+        <!-- Section Analisis Hotspot -->
+        <div class="kaku-profile animate">
+            <div class="kaku-img kaku-img--wide">
+                <img src="Foto Peta/Analisis Hospot (Kernel Density).jpg" alt="Analisis Hotspot Kernel Density">
+            </div>
+            <div class="kaku-content">
+                <h3 class="metod-card-title text-left" style="font-size: 1.3rem; margin-bottom: 20px;">Analisis Hotspot (Kernel Density)</h3>
+                <p>
+                    <strong>Analisis Kernel Density</strong> digunakan untuk mengidentifikasi konsentrasi atau "pusat panas" (hotspot) dari lokasi kompetitor dan kepadatan penduduk. Area berwarna merah tua menunjukkan intensitas persaingan yang sangat tinggi, di mana banyak brand pizza besar saling berdekatan.
+                </p>
+                <p>
+                    Melalui visualisasi ini, kita dapat menemukan "Coldspot" atau wilayah dengan permintaan tinggi namun minim kompetisi, yang merupakan lokasi emas untuk ekspansi outlet baru Kaku Food tanpa harus terjebak dalam perang harga yang ekstrem.
+                </p>
+            </div>
+        </div>
+
+        <!-- Section Analisis Buffer -->
+        <div class="kaku-profile animate kaku-profile--top kaku-profile--right">
+            <div class="kaku-img kaku-img--wide">
+                <img src="Foto Peta/Analisis Buffer Jalan.png" alt="Analisis Buffer Service Area">
+            </div>
+            <div class="kaku-content">
+                <h3 class="metod-card-title text-left" style="font-size: 1.3rem; margin-bottom: 20px;">Analisis Buffer (Jangkauan Layanan)</h3>
+                <p>
+                    <strong>Analisis Buffer</strong> menciptakan zona pengaruh di sekitar outlet Kaku Food untuk mengevaluasi jangkauan layanan. Kami menggunakan radius 1km hingga 3km untuk merepresentasikan jarak tempuh pengiriman (delivery) dan aksesibilitas pelanggan.
+                </p>
+                <p>
+                    Visualisasi ini membantu kita melihat adanya <i>overlap</i> (tumpang tindih) antar outlet yang bisa memicu kanibalisasi pasar, serta mengidentifikasi area pemukiman padat yang saat ini masih berada di luar radius jangkauan layanan outlet yang ada.
+                </p>
+            </div>
+        </div>
+    </section>
+
+
+    <script>
+        // Simple scroll animation
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = 1;
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        });
+
+        document.querySelectorAll('.animate, .card, .kaku-profile, .timeline-item').forEach((el) => {
+            el.style.opacity = 0;
+            el.style.transform = 'translateY(30px)';
+            el.style.transition = 'all 0.8s ease-out';
+            observer.observe(el);
+        });
+
+        // Improved Image Modal Logic
+        window.addEventListener('DOMContentLoaded', () => {
+            const modal = document.getElementById("imageModal");
+            const modalImg = document.getElementById("imgFull");
+            const closeModal = document.querySelector(".close-modal");
+
+            if (modal && modalImg && closeModal) {
+                // Target all images inside map containers
+                const mapImages = document.querySelectorAll('.kaku-img img, .kaku-img--wide img, .qgis-logo-box img, .peta-card img');
+                
+                mapImages.forEach(img => {
+                    img.addEventListener('click', function() {
+                        modal.style.display = "flex"; // Changed to flex for better centering
+                        modalImg.src = this.src;
+                        document.body.style.overflow = "hidden"; // Prevent scrolling when modal is open
+                    });
+                });
+
+                closeModal.addEventListener('click', () => {
+                    modal.style.display = "none";
+                    document.body.style.overflow = "auto";
+                });
+
+                modal.addEventListener('click', (e) => {
+                    if (e.target === modal) {
+                        modal.style.display = "none";
+                        document.body.style.overflow = "auto";
+                    }
+                });
+            }
+
+            // Mobile Menu Toggle Logic
+            const menuBtn = document.getElementById('mobileBtn');
+            const navLinks = document.getElementById('navLinks');
+
+            if (menuBtn && navLinks) {
+                menuBtn.addEventListener('click', () => {
+                    menuBtn.classList.toggle('active');
+                    navLinks.classList.toggle('active');
+                });
+
+                // Dropdown Accordion (Desktop & Mobile)
+                document.querySelectorAll('.dropdown-toggle').forEach(toggle => {
+                    toggle.addEventListener('click', (e) => {
+                        e.preventDefault();
+                        e.stopPropagation();
+                        const parent = toggle.parentElement;
+                        
+                        // Close other dropdowns if any
+                        document.querySelectorAll('.dropdown').forEach(d => {
+                            if (d !== parent) d.classList.remove('open');
+                        });
+                        
+                        parent.classList.toggle('open');
+                    });
+                });
+
+                // Close dropdown when clicking outside
+                document.addEventListener('click', () => {
+                    document.querySelectorAll('.dropdown').forEach(d => {
+                        d.classList.remove('open');
+                    });
+                });
+
+                // Close menu when clicking a standard link (not a toggle)
+                navLinks.querySelectorAll('a:not(.dropdown-toggle)').forEach(link => {
+                    link.addEventListener('click', () => {
+                        menuBtn.classList.remove('active');
+                        navLinks.classList.remove('active');
+                    });
+                });
+            }
+        });
+    </script>
+
+    <!-- Image Lightbox Modal -->
+    <div id="imageModal" class="modal">
+        <span class="close-modal">&times;</span>
+        <img class="modal-content" id="imgFull">
+    </div>
+
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/all.min.css">
+</body>
+</html>
