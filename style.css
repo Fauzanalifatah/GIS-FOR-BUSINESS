@@ -683,11 +683,13 @@ p.lead {
     flex: 1;
 }
 
-.kaku-content h3 {
-    font-size: 1.3rem;
-    margin-bottom: 20px;
+.kaku-profile h3 {
+    font-size: 1.4rem;
+    margin-bottom: 25px;
     color: var(--primary);
     font-weight: 800;
+    width: 100%;
+    display: block;
 }
 
 .kaku-content p {
