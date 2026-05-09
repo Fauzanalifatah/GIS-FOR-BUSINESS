@@ -683,6 +683,13 @@ p.lead {
     flex: 1;
 }
 
+.kaku-content h3 {
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+    color: var(--primary);
+    font-weight: 800;
+}
+
 .kaku-content p {
     color: var(--primary);
     font-weight: 500; /* Removed heavy bold (700) as requested */
@@ -698,7 +705,7 @@ p.lead {
     height: 100%;
     object-fit: cover;
     border-radius: 24px;
-    border: 8px solid #ffffff;
+    /* border: 8px solid #ffffff; */ /* Removed to make it look full */
     box-shadow: 0 15px 45px rgba(0,0,0,0.1);
     transition: transform 0.4s ease;
 }
@@ -709,8 +716,8 @@ p.lead {
 
 /* Wide peta image variant */
 .kaku-img--wide {
-    width: 58%;
-    max-height: 450px; /* Reduced from 600px to stay 'wide' */
+    width: 45%; /* Reduced from 58% to match the feel of Landasan Teori */
+    max-height: 450px; 
     margin-right: 40px;
     margin-bottom: 25px;
     overflow: visible;
@@ -728,19 +735,19 @@ p.lead {
     object-fit: contain;
     border-radius: 24px;
     display: block;
-    border: 1px solid rgba(0,0,0,0.05);
-    padding: 5px;
+    /* border: 1px solid rgba(0,0,0,0.05); */
+    /* padding: 5px; */
     background: #ffffff;
     box-shadow: 0 20px 50px rgba(0,0,0,0.08);
 }
 
 /* Theory specific image variant */
 .kaku-img--theory {
-    width: 35% !important; /* Smaller size as requested */
-    max-height: 420px;
+    width: 30% !important; /* Shrunk from 45% to give text more room */
+    max-height: 450px;
     float: right;
-    margin-left: 40px;
-    margin-top: 40px; /* Adjust position to align with text */
+    margin-left: 40px; 
+    margin-top: 10px; 
     margin-bottom: 25px;
     overflow: visible;
 }
@@ -750,18 +757,13 @@ p.lead {
     height: auto;
     object-fit: contain;
     border-radius: 20px;
-    border: 1px solid rgba(0,0,0,0.05);
-    padding: 5px;
+    /* border: 1px solid rgba(0,0,0,0.05); */
+    /* padding: 5px; */
     background: #ffffff;
     box-shadow: 0 15px 40px rgba(0,0,0,0.08);
     transition: all 0.4s ease;
 }
 
-/* Reduced animation specifically for this image */
-.kaku-img--theory img:hover {
-    transform: scale(1.02) translateY(-3px) !important;
-    box-shadow: 0 20px 50px rgba(0,0,0,0.12) !important;
-}
 
 /* Top-aligned kaku-profile with spacing */
 .kaku-profile--top {
@@ -795,7 +797,7 @@ p.lead {
     height: 450px; /* Fixed height to match both images */
     object-fit: cover; /* Ensures they fill the area uniformly */
     border-radius: 24px;
-    border: 8px solid #ffffff; /* Consistent White Border */
+    /* border: 8px solid #ffffff; */ /* Consistent White Border */
     box-shadow: 0 15px 45px rgba(0,0,0,0.1); /* Consistent Shadow */
     background: #ffffff;
     display: block;
@@ -1587,22 +1589,35 @@ footer p {
     h1 { font-size: 2.8rem; letter-spacing: -1px; }
     p.lead { font-size: 1.1rem; }
 
-    /* Fix messy mobile layout */
+    /* Fix messy mobile layout - Forced Vertical Stacking */
     .kaku-profile {
-        flex-direction: column;
-        gap: 30px;
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 20px;
         align-items: stretch;
+        margin-bottom: 50px;
     }
 
-    .kaku-img {
-        width: 100%;
-        height: 320px; /* Fixed height for 'lebar' look */
+    .kaku-img, 
+    .kaku-img--wide, 
+    .kaku-img--theory {
+        float: none !important;
+        width: 100% !important;
+        height: auto !important;
+        max-height: 350px;
+        margin: 0 0 20px 0 !important;
+        display: flex;
+        justify-content: center;
+        align-items: center;
     }
 
-    .kaku-img--wide {
+    /* Ensure images inside containers behave */
+    .kaku-img img, 
+    .kaku-img--wide img, 
+    .kaku-img--theory img {
         width: 100%;
-        height: 320px; /* Fixed height for 'lebar' look */
-        max-height: 320px;
+        height: 100%;
+        object-fit: cover;
     }
 
     .kaku-content p {
@@ -1698,16 +1713,16 @@ footer p {
     transform: rotate(90deg);
 }
 
-/* Professional Hover Animation for Maps and Images */
-.kaku-img img, .kaku-img--wide img, .peta-card img, .org-photo img {
+/* Professional Hover Animation for Maps and Images - Reduced Intensity */
+.kaku-img img, .kaku-img--wide img, .kaku-img--theory img, .peta-card img, .org-photo img {
     cursor: pointer;
-    transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    transition: all 0.5s cubic-bezier(0.165, 0.84, 0.44, 1);
     transform-origin: center;
 }
 
-.kaku-img img:hover, .kaku-img--wide img:hover, .peta-card img:hover, .org-photo img:hover {
-    transform: scale(1.05) translateY(-10px); /* Zoom and Lift effect */
-    box-shadow: 0 25px 60px rgba(0,0,0,0.2); /* Deeper shadow on hover */
-    filter: brightness(1.05); /* Slight brightness boost */
+.kaku-img img:hover, .kaku-img--wide img:hover, .kaku-img--theory img:hover, .peta-card img:hover, .org-photo img:hover {
+    transform: scale(1.02) translateY(-3px); /* Reduced Zoom and Lift effect */
+    box-shadow: 0 20px 50px rgba(0,0,0,0.15); /* Softer shadow on hover */
+    filter: brightness(1.02); /* Very slight brightness boost */
     z-index: 10;
 }
